@@ -1,0 +1,9 @@
+customer_id,signup_date,segment,plan,monthly_revenue,region,is_churned
+C001,2024-01-10,SMB,Basic,49.0,West,0
+C002,2024-02-15,Enterprise,Pro,199.0,East,0
+C003,2024-03-01,SMB,Basic,39.0,West,1
+C004,2024-04-20,Consumer,Basic,29.0,South,0
+C005,2024-05-05,Consumer,Pro,59.0,South,1
+C006,2024-05-18,SMB,Pro,89.0,Midwest,0
+C007,2024-06-01,Enterprise,Pro,249.0,West,0
+C008,2024-06-10,Consumer,Basic,25.0,East,1

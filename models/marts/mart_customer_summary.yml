@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: mart_customer_summary
+    description: "Segment/plan/region level summary for churn and revenue KPIs."
+    columns:
+      - name: segment
+        tests: [not_null]
+      - name: plan
+        tests: [not_null]
+      - name: region
+        tests: [not_null]
+      - name: total_customers
+        tests: [not_null]
+      - name: churn_rate
+        tests: [not_null]

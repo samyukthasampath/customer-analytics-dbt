@@ -1,0 +1,12 @@
+# Python
+.venv/
+
+# dbt
+target/
+dbt_packages/
+logs/
+*.duckdb
+
+# OS
+.DS_Store
+Thumbs.db

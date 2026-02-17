@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: int_customer_metrics
+    description: "Customer-level metrics derived from staged customer data."
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+      - name: tenure_months
+        tests:
+          - not_null
+      - name: est_lifetime_value
+        tests:
+          - not_null

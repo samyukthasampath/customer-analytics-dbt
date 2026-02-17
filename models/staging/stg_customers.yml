@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: stg_customers
+    description: "Staged customer data with standardized casing and correct data types."
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+          - unique
+      - name: signup_date
+        tests:
+          - not_null
+      - name: monthly_revenue
+        tests:
+          - not_null
